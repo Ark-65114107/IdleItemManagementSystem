@@ -1,0 +1,17 @@
+package com.stu.idleitems.dto;
+
+import lombok.Data;
+
+@Data
+public class UserVO {
+
+    private Long id;
+    private String loginName;
+    private String displayName;
+    private String avatarUri;
+    private String displayAvatarUri;
+    private String phone;
+    private String email;
+    private String roleCode;
+    private String accountState;
+}
